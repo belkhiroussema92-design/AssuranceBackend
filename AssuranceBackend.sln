@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssuranceBackend", "AssuranceBackend.csproj", "{39717306-C21A-8557-458C-168AD3E4C888}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{39717306-C21A-8557-458C-168AD3E4C888}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39717306-C21A-8557-458C-168AD3E4C888}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39717306-C21A-8557-458C-168AD3E4C888}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39717306-C21A-8557-458C-168AD3E4C888}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55347856-00A8-4B71-B318-5F81F438D761}
+	EndGlobalSection
+EndGlobal
